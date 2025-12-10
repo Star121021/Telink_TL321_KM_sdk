@@ -1,0 +1,5 @@
+tl_ble_sdk升级不能直接替换文件列表：
+tl_ble_sdk\drivers\TL321X\usbhw.h
+tl_ble_sdk\stack\ble\service\hids.h
+tl_ble_sdk\tl_common.h
+\tl_ble_sdk\vendor\common\user_config.h
